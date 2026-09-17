@@ -7,4 +7,5 @@ Introduccion aquie
 ## Documentación
 ___
 ## Recursos adicionales
-[Ruta de Mejoramiento Institucional para una educacion de calidad](https://github.com/user-attachments/files/32343361/PMI.y.autoevaluacion.pdf)
+[Ruta de Mejoramiento Institucional para una educacion de calidad](https://github.com/user-attachments/files/32343392/articles-430002_recurso_3.pdf)
+

@@ -6,3 +6,5 @@ Introduccion aquie
 - [Diagrama de Flujo](https://github.com/edben110/AutoevaluacionYPMI/wiki/Link-diagrama-de-flujo)
 ## Documentación
 ___
+## Recursos adicionales
+[Ruta de Mejoramiento Institucional para una educacion de calidad](https://github.com/user-attachments/files/32343361/PMI.y.autoevaluacion.pdf)

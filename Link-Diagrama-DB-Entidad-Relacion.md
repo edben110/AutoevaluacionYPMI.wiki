@@ -1,1 +1,1 @@
-https://lucid.app/lucidchart/577c7941-04c3-4f6f-983d-db97ae26d197/edit?viewport_loc=-2053%2C-2364%2C2714%2C2295%2C0_0&invitationId=inv_f681c5f0-93c9-4836-89ca-fc71e7133fa6
+[Diagrama Entidad Relacion](https://lucid.app/lucidchart/577c7941-04c3-4f6f-983d-db97ae26d197/editviewport_loc=-2053%2C-2364%2C2714%2C2295%2C0_0&invitationId=inv_f681c5f0-93c9-4836-89ca-fc71e7133fa6)

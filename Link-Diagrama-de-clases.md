@@ -1,1 +1,1 @@
-https://drive.google.com/file/d/1wdsIUYwNhme01pFZkggHU4-7A-VssIRS/view?usp=sharing
+[Diagrama de clases](https://drive.google.com/file/d/1wdsIUYwNhme01pFZkggHU4-7A-VssIRS/view?usp=sharing)

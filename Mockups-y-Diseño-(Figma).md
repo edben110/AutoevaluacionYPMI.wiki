@@ -1,0 +1,2 @@
+[Diseño de Figma](https://www.figma.com/design/EdMJfpAanVmcHrRH15FQQT/SEM-Mockups?node-id=1-40&t=XQWMzQcag3C71vPT-1) \
+Mockups y diseño propuesto para la ejecución del proyecto planteado en este repositorio.
